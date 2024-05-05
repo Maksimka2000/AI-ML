@@ -1,0 +1,28 @@
+Implement, train, and test a neural network model for classifying images from the CIFAR-10 dataset. The dataset consists of 60,000 color images (32×32 pixels) divided into 10 classes, including cars, dogs, ships, and more.  
+
+Model Guidelines:  
+- Use Conv2D, Dropout, Dense, MaxPooling2D, and Flatten layers.  
+- If your network exceeds 10 layers, use a kernel_initializer to improve performance and prevent the vanishing gradient problem.  
+
+Evaluation Criteria:  
+Your model's performance will be graded based on final accuracy on the test data:  
+- Accuracy < 0.599 → 0 points    
+- 0.600 < Accuracy < 0.699 → 12 points  
+- 0.700 < Accuracy > 0.779 → 14 points
+- 0.78 < Accuracy > 0.799 → 20 points
+- Accuracy > 0.800 → 22 points
+
+Required Outputs (to be included in the report):  
+- Network architecture visualization  
+- Exported model file (`.keras`)  
+- Confusion matrix  
+- Training history plot (accuracy/loss curves)  
+- Final accuracy on the test data  
+- Source code  
+
+Supplementary materials available at: `sftp.pjwstk.edu.pl/public/mmajew/WMA/10 Project 04_Convolutional Neural Networks`
+You can modify existing templates from `sftp.pjwstk.edu.pl/public/mmajew/WMA/09/`  
+  - `01_a_fashion_mnist_training`  
+  - `01_b_fashion_mnist_import`  
+
+Reminder: Upload your programs to the assignment in Microsoft Teams. Projects will be evaluated after an in-person code defense at the academy. You may include notes and comments in your code to explain its functionality. However, the key requirement is to understand how the code works and what each function does—not to memorize it :) Projects submitted after the deadline will receive a maximum of 50% of the total points.

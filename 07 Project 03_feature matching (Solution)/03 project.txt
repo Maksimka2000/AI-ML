@@ -1,0 +1,17 @@
+Project 3 – Feature Matching (16 Points)
+
+Develop programs that detect key features in images and perform feature matching using computer vision techniques.
+Program 1 – Feature Detection on a Single Image (4 points)  
+   - Load `photo_1.jpg`.  
+   - Detect and display the 4 strongest corners using Harris Corner Detection. (2 points)  
+   - Detect and display key points using the SIFT (Scale-Invariant Feature Transform) method. (2 points)  
+Program 2 – Feature Matching Between Two Images (6 points)  
+   - Load `photo_2_query.jpg` and `photo_2_train.jpg`.  
+   - Perform feature matching between the two images.(2 points)
+   - Use homography to align the images and draw matching lines between corresponding key points. (4 points)  
+Program 3 – Object Tracking in a Video (6 points)  
+   - Load `photo_3_query.jpg` and `video_3_train.mp4`.  
+   - Perform feature matching with homography to identify the object in the video.(2 points)
+   - Track the object throughout the video and draw a rectangle around it to indicate its position. (4 points)  
+Supplementary materials are available at: `sftp.pjwstk.edu.pl/public/mmajew/WMA/07 Project 03_feature matching`
+Reminder: Upload your programs to the assignment in Microsoft Teams. Projects will be evaluated after an in-person code defense at the academy. You may include notes and comments in your code to explain its functionality. However, the key requirement is to understand how the code works and what each function does—not to memorize it :) Projects submitted after the deadline will receive a maximum of 50% of the total points.

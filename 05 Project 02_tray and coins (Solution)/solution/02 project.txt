@@ -1,0 +1,18 @@
+Project 2 – Detecting and Counting Coins on a Tray (16 Points)
+
+Write a program that analyzes an image of a tray containing coins and performs the following tasks. Your program should work on `tray8.jpg` and be fine-tuned to also process `tray3.jpg` and `tray7.jpg`.  
+1. Detect the tray:  
+   - Identify and extract the contour of the tray. (4 points)  
+   - Calculate the area enclosed by the tray's contour. (2 points)  
+2. Detect the coins:  
+   - Use the Hough Transform to detect as many coins as possible. (4 points)  
+3. Classify and count the coins:  
+   - Count the number of big coins inside the tray. (1 point)  
+   - Count the number of small coins inside the tray. (1 point)  
+   - Count the number of big coins outside the tray. (1 point)  
+   - Count the number of small coins outside the tray. (1 point)  
+4. Optimize performance:  
+   - Fine-tune your system to correctly process `tray3.jpg` and `tray7.jpg`. (2 points)  
+Supplementary materials are available at:  
+`sftp.pjwstk.edu.pl/public/mmajew/WMA/05 Project 02_tray and coins`  
+Reminder: Upload your programs to the assignment in Microsoft Teams. Projects will be evaluated after an in-person code defense at the academy. You may include notes and comments in your code to explain its functionality. However, the key requirement is to understand how the code works and what each function does—not to memorize it :) Projects submitted after the deadline will receive a maximum of 50% of the total points.

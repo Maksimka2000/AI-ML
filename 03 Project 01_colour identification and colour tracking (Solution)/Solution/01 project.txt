@@ -1,0 +1,23 @@
+Project 1 - Color Identification and Tracking
+
+Resources are available at: FTP(Public)/mmajew/WMA/03/
+--
+Program 1: Detecting a Red Ball in an Image (10 Points)
+Develop a program to identify and track a red ball in the image "red_ball.jpg.":  
+1. Import necessary libraries: OpenCV (cv2), NumPy, and sys (1 point).  
+2. Load the image: Upload *red_ball.jpg* (1 point).  
+3. Verify image loading: Implement a condition to ensure the image loads correctly (e.g., using `sys.exit()` for error handling) (1 point).  
+4. Convert to HSV color space: Transform the image from RGB to HSV format (1 point).  
+5. Define color boundaries: Set appropriate HSV thresholds to detect the red ball (1 point).  
+6. Create a mask: Apply the color filter to isolate red regions in the image (1 point).  
+7. Remove noise: Use morphological operations to refine the mask (1 point).  
+8. Detect contours: Identify contours in the processed mask and draw them on the original image (1 point).  
+9. Find the centroid: Calculate the center of gravity of the ball and mark it with a small circle (1 point).  
+10. Label the ball: Overlay the text "Red Ball" near the detected centroid (1 point).
+--
+Program 2: Tracking a Red Ball in a Video (6 Points)
+Extend Program 1 to track a moving red ball in the video "rgb_ball_720.mp4.":  
+1. Load the video: Import *rgb_ball_720.mp4* and verify successful loading using `cap.read()` (2 points).  
+2. Track the red ball: Apply the same detection and tracking process from Program 1 to each frame of the video (4 points).
+--
+Reminder: Upload your programs to the assignment in Microsoft Teams. Projects will be evaluated after an in-person code defense at the academy. You may include notes and comments in your code to explain its functionality. However, the key requirement is to understand how the code works and what each function does—not to memorize it :) Projects submitted after the deadline will receive a maximum of 50% of the total points.

@@ -1,0 +1,16 @@
+Mini-project: k-means
+Implement the k-means algorithm. Cluster the iris dataset in in iris.data.
+Important: this is an unsupervised learning method, so you should ignore the decision
+attribute. You can use it at the end to evaluate the clustering.
+Additional requirements:
+ Allow the user to pick k.
+ After every iteration: print the sum of distances from each point from its centroid.
+This value should decrease with every iteration. Note: print the total for all points,
+not each cluster separately. Example:
+Iteration 1: 126.38
+Iteration 2: 86.34
+Iteration 3: 49.91
+...
+ At the end: print the members of each cluster.
+ Optional: print measures of cluster homogeneity, eg. percentage of each iris class
+per cluster, or entropy.
